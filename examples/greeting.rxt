@@ -1,0 +1,11 @@
+<px:def fn="Greeting" args="name, isVip">
+  <div class="greeting-container">
+    <px:if test="isVip">
+      <h1 class="vip">VIP Welcome, {?_ name ?}!</h1>
+    </px:if>
+    <px:else>
+      <h1>Hello, {?_ name ?}!</h1>
+    </px:else>
+    <p>Nice to see you today.</p>
+  </div>
+</px:def>

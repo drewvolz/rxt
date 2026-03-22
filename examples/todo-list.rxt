@@ -1,0 +1,7 @@
+<px:def fn="TodoList" args="items">
+  <ul>
+    <px:for in="items" item="item" index="i">
+      <li key="{?_ i ?}">{?_ item ?}</li>
+    </px:for>
+  </ul>
+</px:def>
